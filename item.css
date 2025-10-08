@@ -1,0 +1,90 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdebf3;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: rgb(55, 119, 208);
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #9dcdfd;
+  color: rgb(240, 82, 127);
+}
+
+.nav-item .dropdown-item:hover {
+  background-color: #9dcdfd;
+  color: rgb(16, 60, 163);
+}
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.category-btn {
+  margin: 5px;
+}
+
+/* Category groups */
+.makeup-group,
+.skincare-group,
+.shampoo-group {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #cefbd2;
+  margin-bottom: 40px;
+}
+
+.kpop-group {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff5f8;
+  margin-bottom: 40px;
+}
+
+.category-title {
+  font-size: 28px;
+  margin: 30px 0 20px 0;
+  font-weight: bold;
+  color: #b76e79;
+  text-transform: uppercase;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.product .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product .card img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.product .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product .btn {
+  margin: 3px;
+}
+body { background-color: #fdebf3; }
+.cart-container { max-width: 800px; margin: 50px auto; background: white; padding: 20px; border-radius: 10px; }
+.remove-btn { color: red; cursor: pointer; }
